@@ -16,3 +16,8 @@ The Android app reads:
 Do not manually edit generated channel entries unless you are repairing a release. The Xgram Android release workflow updates this file after publishing the APK.
 
 Stable releases are regular GitHub Releases. Beta releases are marked as prereleases.
+
+
+## Publishing credentials
+
+The automated publisher runs from `Star-AI-2026/Xgram_Android`. Configure a fine-grained personal access token as the Actions secret `XGRAM_DOWNLOAD_TOKEN` in that source repository. Limit the token to this download repository and grant **Contents: Read and write** permission (Metadata read is required). Never commit the token or place it in the public update manifest.
